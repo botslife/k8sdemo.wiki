@@ -1,1 +1,2 @@
 * [Source](https://towardsdatascience.com/deploying-a-docker-container-with-ecs-and-fargate-7b0cbc9cd608) for AWS ECR and ECS creation
+* AWS's [source](https://aws.amazon.com/blogs/compute/building-deploying-and-operating-containerized-applications-with-aws-fargate/) for the same 
