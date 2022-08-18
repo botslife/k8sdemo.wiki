@@ -1,0 +1,1 @@
+* [Source](https://towardsdatascience.com/deploying-a-docker-container-with-ecs-and-fargate-7b0cbc9cd608) for AWS ECR and ECS creation
